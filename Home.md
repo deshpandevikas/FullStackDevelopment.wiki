@@ -23,3 +23,9 @@ The node.js script excepts the request to be in POST method and the response dep
 ************
 write details about the files you have
 ************
+
+#Android Mobile Application
+1Main Activity: In this page we mention the major and minor id's of the beacons to be used by beacon manager. We used okHttp to build a connection to the server and return back the results based on proximity of beacons.
+2RecyclerAdapter - Recycler adapter to build a recycler view to display items.
+3JSONParser-Java file to parse JSON input and return theJSON output.
+4Shopping - Class to store related files.
