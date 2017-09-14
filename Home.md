@@ -1,0 +1,25 @@
+                                                      Team Members
+
+                                                  * Venkatesh Bonageri
+
+                                                  * Sai Nishanth Dilly
+ 
+                                                  * Vikas Deshpande
+
+##Introduction
+
+The assignment focused on using bluetooth beacons to provide indoor proximity information in a grocery store evironment. Bluetooth Beacons will places on each of the store’s aisles.
+
+##MYSQL
+The backend (MYSQL) along with the images for all the products has been deployed in 000 Web hosting service. It contains a table which has the details of discounts extracted from a JSON file. 
+
+************************
+Put table screenshot here
+************************
+
+##node.js
+The node.js script excepts the request to be in POST method and the response depending on the proximity of the beacons will be in JSON format.
+
+************
+write details about the files you have
+************
